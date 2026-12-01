@@ -25,12 +25,12 @@ describe compatibility.
 
 ## Download
 
-**[v1.2.1](https://github.com/stoatworks-labs/companion-module-openrcs/releases/tag/v1.2.1)**
+**[v1.2.2](https://github.com/stoatworks-labs/companion-module-openrcs/releases/tag/v1.2.2)**
 
 This release contains:
 
 - [`companion-module-openrcs-pkg.tgz`](https://github.com/stoatworks-labs/companion-module-openrcs/releases/latest/download/companion-module-openrcs-pkg.tgz) — npm package, 10 KB
-- [`openrcs-1.2.1.tgz`](https://github.com/stoatworks-labs/companion-module-openrcs/releases/download/v1.2.1/openrcs-1.2.1.tgz) — npm package, 10 KB
+- [`openrcs-1.2.2.tgz`](https://github.com/stoatworks-labs/companion-module-openrcs/releases/download/v1.2.2/openrcs-1.2.2.tgz) — npm package, 10 KB
 
 All builds, checksums and release notes: [github.com/stoatworks-labs/companion-module-openrcs/releases](https://github.com/stoatworks-labs/companion-module-openrcs/releases).
 
